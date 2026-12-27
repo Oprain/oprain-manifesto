@@ -1,35 +1,9 @@
 # Oprain Manifesto
 
-Consensus · Rationality · Humanity
+We believe in coherent and universal logic, and act for conscious subjects
 
-Edited on October 20, 2026. (v0.1)
+We construct and teach a minimal system of rationality for human autonomy and consensus
 
-## Consensus
+We build personal infrastructure to ensure individual privacy and sovereignty
 
-We reason from axioms through coherent logic and mathematics, with verifiable physical frameworks defining the limits of feasibility.
-
-Everyone is equal as they have a independent version of the world, observed and felt.
-
-Axiomatic consensus built on zero trust is far stronger than rule by violence.
-
-## Values
-
-Free, universal reasoning should enrich humanity, never diminish it.
-
-Humanity will be advanced by but not deprived by the power of the elegant, universal, and unchained thinking and feeling.
-
-We envision an efficient, elegant future built through voluntary cooperation guided by consensus.
-
-## Actions
-
-An efficient and elegant future built by spontaneous work under consensus and resonance.
-
-We use reason to deconstruct existing systems of power and propose new forms grounded in knowledge.
-
-We advance equality by strengthening everyone’s capacity to reason.
-
-We develop open, distributed, high-performance sovereign technology for all.
-
-We respect and protect expressions of humanity, including art and love.
-
-Sol Wang & Even Li & DYY & Huige
+We maintain zero-trust public protocols to protect civic freedom and verifiable trust
